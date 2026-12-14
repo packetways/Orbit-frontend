@@ -14,4 +14,7 @@ The files in vendor/ keep their own licences: Vue, three.js and Spark (MIT), the
 (Apache-2.0), Gothic A1 and Space Grotesk (SIL Open Font License 1.1). vendor/README.md lists each file with its
 source, version and licence file.
 
+app/glass.js (the "?look=glass" trial) adapts the refraction of liquid-glass-js
+(https://github.com/dashersw/liquid-glass-js, Copyright (c) 2025 Armagan Amcalar, MIT); its notice is in that file.
+
 Licences and conditions of everything the project uses: https://github.com/packetways/Orbit/blob/main/docs/licenses.md

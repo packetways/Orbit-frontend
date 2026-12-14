@@ -44,7 +44,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 주소 뒤에 `?look=glass`를 붙이면 기본 화면 위에 유리 모양을 얹는다. 붙이지 않으면 전과 똑같다.
 기본으로 할지는 아직 정하지 않았다.
 
-![전과 후(컴퓨터), 휴대폰의 밝게·설정 시트·어둡게·내렸을 때, 3D 위 유리 막대를 키워 본 것](../../results/grids/app/app_v9_glass.jpg)
+![전과 후(컴퓨터), 휴대폰의 밝게·설정 시트·어둡게·내렸을 때, 3D 위 유리 막대를 키워 본 것](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v9_glass.jpg)
 
 세 가지를 따라 했다. 둘은 디자인 안내서(코드를 가져오지 않음), 하나는 코드를 고쳐 썼다.
 
