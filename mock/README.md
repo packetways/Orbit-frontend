@@ -1,6 +1,6 @@
 # 가짜 백엔드 (`frontend/mock/`)
 
-[docs/api.md](../../docs/api.md) 초안과 같은 주소에 같은 JSON으로 답하는 작은 서버다. 3D를 실제로 만들지는 않는다. 사진을
+[docs/api.md](https://github.com/packetways/Orbit/blob/main/docs/api.md) 초안과 같은 주소에 같은 JSON으로 답하는 작은 서버다. 3D를 실제로 만들지는 않는다. 사진을
 받으면 미리 만든 예제 결과 하나를 돌려준다. 그래서 GPU나 Django 없이도 휴대폰 화면을 끝까지 만들고 시험할 수 있다.
 
 ## 두 가지 개념

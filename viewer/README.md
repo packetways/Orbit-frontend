@@ -1,7 +1,7 @@
 # 3D 뷰어 (`frontend/viewer/`)
 
 경량 Idol 결과(.ply)를 브라우저에서 여는 순수 JS 모듈이다. 라이브러리는 Spark 2.4.0 + three.js 0.187.0이다. 고른 이유는
-[docs/viewer-choice.md](../../docs/viewer-choice.md)에 있다. 라이브러리 파일은 [`../vendor/`](../vendor/README.md)에 같이 두어
+[docs/viewer-choice.md](https://github.com/packetways/Orbit/blob/main/docs/viewer-choice.md)에 있다. 라이브러리 파일은 [`../vendor/`](../vendor/README.md)에 같이 두어
 인터넷 없이도 돈다.
 
 - `viewer.js`: 뷰어 모듈. 페이지나 Vue 컴포넌트가 이것만 부른다.

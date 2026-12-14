@@ -2,12 +2,12 @@
 
 사진 한 장을 올려 3D를 만들고, 비슷한 물체를 보고, 3D 파일을 내려받는 화면이다. 화면 하나가 폭에 따라 모양을 바꾼다.
 휴대폰에서는 한 줄로 쌓이고, 컴퓨터에서는 왼쪽에 사진이나 3D, 오른쪽에 패널이 놓인다. 밝은 화면과 어두운 화면이 있다.
-Vue 3.5.47을 빌드 없이 쓴다. 서버와는 [docs/api.md](../../docs/api.md) 약속대로만 말하므로
+Vue 3.5.47을 빌드 없이 쓴다. 서버와는 [docs/api.md](https://github.com/packetways/Orbit/blob/main/docs/api.md) 약속대로만 말하므로
 [가짜 백엔드](../mock/README.md)와 진짜 백엔드에 똑같이 붙는다.
 
-![컴퓨터(밝은·어두운)와 휴대폰(올리기·기다리기·결과 밝은·어두운) 화면](../../results/grids/app/app_v2_responsive.jpg)
+![컴퓨터(밝은·어두운)와 휴대폰(올리기·기다리기·결과 밝은·어두운) 화면](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v2_responsive.jpg)
 
-v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1.jpg](../../results/grids/app/app_v1.jpg)에 있다. v2의 모양은
+v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1.jpg](https://github.com/packetways/Orbit/blob/main/results/grids/app/app_v1.jpg)에 있다. v2의 모양은
 디자인 시안 B와 D를 섞은 E(어두운)와 F(밝은)였다. 12/13부터 기본 모양은 피그마 시안 없이 새로 짠
 ["라이트박스"](#라이트박스-1213-피그마-시안-대신)이고, 12/14부터는 그 위에 [제품 페이지 모양](#제품-페이지-첫-화면-1213-밤-예시-1214부터-기본)을
 늘 얹는다. 피그마 시안 모양은 뺐다([기본으로 정한 것](#기본으로-정한-것-1214-보고-52)).
@@ -17,7 +17,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 12/13에 예시로 만든 것 세 가지를 12/14에 기본으로 정했다. 이제 주소 뒤에 아무것도 붙이지 않아도 아래가 다 보인다.
 `?look=`와 `?try=`는 더 이상 읽지 않는다. 붙여도 같은 기본 화면이 열린다.
 
-![기본 화면: 컴퓨터와 휴대폰의 제품 페이지 첫 화면, 바닥 그림자가 있는 결과, 스쿠터 사진 36장 중 남긴 18장](../../results/grids/app/app_v8_default.jpg)
+![기본 화면: 컴퓨터와 휴대폰의 제품 페이지 첫 화면, 바닥 그림자가 있는 결과, 스쿠터 사진 36장 중 남긴 18장](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v8_default.jpg)
 
 - **모양은 라이트박스 하나.** 피그마 시안 모양(`app-figma.css`, `?look=figma`)을 뺐다. 그 파일은 저장소 기록에만 남아 있다
   (커밋 `8617861`까지).
@@ -64,9 +64,9 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 
 ## 설정 (12/13, 지시 15-2)
 
-![설정 화면: 컴퓨터는 설정 버튼 아래 작은 창, 휴대폰·태블릿은 아래에서 올라오는 시트](../../results/grids/app/app_v3_settings.jpg)
+![설정 화면: 컴퓨터는 설정 버튼 아래 작은 창, 휴대폰·태블릿은 아래에서 올라오는 시트](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_settings.jpg)
 
-![휴대폰에서 설정 시트가 0.36초 동안 올라오고, 밝게와 기기 설정 따르기를 고르는 모습](../../results/grids/app/app_v3_settings_sheet.gif)
+![휴대폰에서 설정 시트가 0.36초 동안 올라오고, 밝게와 기기 설정 따르기를 고르는 모습](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_settings_sheet.gif)
 
 - 위 막대 오른쪽의 설정 버튼(조절 막대 아이콘)으로 연다. 폭이 960px 아래(휴대폰·태블릿)면 아래에서 올라오는 시트,
   960px 이상(컴퓨터)이면 버튼 바로 아래 작은 창이다. 바깥을 누르거나, 닫기 버튼, Esc로 닫는다.
@@ -84,9 +84,9 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 (세 화면, 폭 조건, 움직임, 44px 누를 곳, 대비)은 지시 15 그대로 두고 겉모양만 바꿨다. 전 모양은 `app-figma.css`로 남겨
 주소 뒤 `?look=figma`로 비교할 수 있게 했다가, 12/14 결정으로 뺐다(보고 52).
 
-![새 디자인 라이트박스: 휴대폰 밝게(①②③과 설정), 어둡게, 컴퓨터 밝게(결과)와 어둡게(기다리기)](../../results/grids/app/app_v4_lightbox.jpg)
+![새 디자인 라이트박스: 휴대폰 밝게(①②③과 설정), 어둡게, 컴퓨터 밝게(결과)와 어둡게(기다리기)](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_lightbox.jpg)
 
-![같은 화면의 전과 후: 피그마 시안의 기다리기·결과와 라이트박스의 기다리기·결과(휴대폰 375, 밝게)](../../results/grids/app/app_v4_before_after.jpg)
+![같은 화면의 전과 후: 피그마 시안의 기다리기·결과와 라이트박스의 기다리기·결과(휴대폰 375, 밝게)](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_before_after.jpg)
 
 - **생각:** 물체는 늘 같은 밝은 상자 위에 놓인다. ①에서는 고른 사진이, ②에서는 훑는 빛이 지나가는 사진이, ③에서는 3D가
   같은 회색 상자(`--stage`, `#ececea`) 위에 있다. 사진이 3D로 바뀌는 일이 한자리에서 일어나는 것처럼 보이게 했다.
@@ -128,9 +128,9 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 (CSS, 브라우저의 `element.animate()`, 이미 쓰는 three.js). 셋 다 들어 있다(12/13에는 피그마 모양에 2가 없었는데, 그 모양은
 12/14에 뺐다).
 
-![휴대폰에서 ①→②→③: 단계가 넘어갈 때 주황 띠가 미끄러지고, ③에서 사진이 3D로 바뀐 뒤 한 바퀴 돈다](../../results/grids/app/app_v4_motion.gif)
+![휴대폰에서 ①→②→③: 단계가 넘어갈 때 주황 띠가 미끄러지고, ③에서 사진이 3D로 바뀐 뒤 한 바퀴 돈다](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_motion.gif)
 
-![사진이 3D로 바뀌는 순간 여섯 장면, 단계 띠 네 장면(0~0.6초), 내려받기 화살표 네 장면(0~0.28초)](../../results/grids/app/app_v4_motion.jpg)
+![사진이 3D로 바뀌는 순간 여섯 장면, 단계 띠 네 장면(0~0.6초), 내려받기 화살표 네 장면(0~0.28초)](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_motion.jpg)
 
 1. **사진이 3D로 바뀌는 순간** (`ViewerPane.js`의 `intro`, `viewer.js`의 `whenVisible`·`objectBox`·`turnOnce`). ③이 열리면
    3D 상자에 먼저 모델이 본 사진(`result.input_url`)의 물체가 검은 배경 없이, 흐리고 조금 작게 시작해 또렷해지며 나타나고(0.55초),
@@ -154,7 +154,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
    - 다른 사이트에 있는 사진(백엔드가 다른 주소이고 CORS를 허락하지 않을 때)은 읽을 수 없으므로 사진 없이 3D만 나타난다. 검은
      네모를 보이느니 건너뛰는 편이 낫다.
 
-   ![전: 검은 네모가 줄어들었다가 옅어짐. 후: 물체만 나오고 3D 자리로 옮겨 간 뒤 3D로 바뀜](../../results/grids/app/app_v4_cutout.jpg)
+   ![전: 검은 네모가 줄어들었다가 옅어짐. 후: 물체만 나오고 3D 자리로 옮겨 간 뒤 3D로 바뀜](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_cutout.jpg)
 
    - **iOS식으로 다듬기(12/13 저녁).** iOS에서 앱이나 사진이 열릴 때처럼, 물체가 흐리고 92% 크기에서 시작해 또렷해지며
      제 크기가 된다(0.55초, `--spring` 곡선이라 빨리 출발해 부드럽게 멈춘다). 사진과 3D를 바꿀 때는 iOS의 기호 바꾸기처럼
@@ -162,7 +162,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
      두 물체가 겹치는 0.3초쯤 둘 다 흐려서, 눈 위치가 조금 달라도 겹친 테두리가 보이지 않는다. 새로 움직이는 값은 CSS
      `filter: blur()` 하나다. 상자 하나(3D 창)에서 0.5초 동안만 쓰고, 끝나면 `none`으로 돌아가 3D를 돌릴 때는 흐림 계산이 없다.
 
-   ![전: 사진이 바로 또렷하게 나오고 겹쳐 바뀔 때 눈이 두 겹. 후: 흐리고 작게 시작해 또렷해지고, 바뀔 때 둘 다 잠깐 흐려짐. 아래: 막대 12개가 도는 불러오기 표시](../../results/grids/app/app_v4_ios.jpg)
+   ![전: 사진이 바로 또렷하게 나오고 겹쳐 바뀔 때 눈이 두 겹. 후: 흐리고 작게 시작해 또렷해지고, 바뀔 때 둘 다 잠깐 흐려짐. 아래: 막대 12개가 도는 불러오기 표시](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_ios.jpg)
 
    - 3D를 손으로 잡으면 도는 것이 그 자리에서 멈춘다. "처음 시점", "자동 회전"을 눌러도 멈춘다. 닮은 물체를 골랐다가 돌아올 때는
      다시 하지 않는다. 3D가 1.5초 넘게 걸리면 사진 위에 "3D 불러오는 중…"이 뜬다. 이 글자 위에는 iOS의 기다리기 표시처럼
@@ -185,9 +185,9 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 애플 공식 사이트(apple.com/kr)의 제품 페이지 느낌을 ① 첫 화면에 옮겼다. 12/13에는 주소 뒤에 `?try=showcase`를 붙일 때만 보이는
 예시였고, 12/14부터 기본이다([기본으로 정한 것](#기본으로-정한-것-1214-보고-52)). 아래는 12/13에 쓴 설명이고, 바뀐 곳만 고쳤다.
 
-![예시 제품 페이지: 지금 ①과 예시 ①(휴대폰 밝게·어둡게, 컴퓨터), 사진을 고른 뒤의 ①②③, 가져온 색](../../results/grids/app/app_v5_showcase.jpg)
+![예시 제품 페이지: 지금 ①과 예시 ①(휴대폰 밝게·어둡게, 컴퓨터), 사진을 고른 뒤의 ①②③, 가져온 색](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v5_showcase.jpg)
 
-![첫 화면의 스쿠터가 한 바퀴 도는 모습 (12/13, 사진 36장)](../../results/grids/app/app_v5_showcase_turn.gif)
+![첫 화면의 스쿠터가 한 바퀴 도는 모습 (12/13, 사진 36장)](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v5_showcase_turn.gif)
 
 - **가져온 것.** 사이트를 열어 값을 재서 옮겼다.
   - 색: 글자 `#1d1d1f`, 흐린 글자 `#6e6e73`, 띠와 카드 `#f5f5f7`, 누르는 것 `#0071e3`, 글자 링크 `#0066cc`. 어두운 테마는
@@ -225,7 +225,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 처음 만든 예시는 첫 화면만 다듬었다. 사진을 고른 뒤 ①, ②, ③은 색만 바뀌어서 다른 앱처럼 보였다. 특히 폭 824px 창에서는
 휴대폰용 좁은 한 줄이 가운데 떠 있었다. 그래서 이 셋도 같은 페이지처럼 맞췄다.
 
-![창 폭 824px에서 고치기 전과 뒤, 컴퓨터 밝게·어둡게, 휴대폰](../../results/grids/app/app_v6_showcase_screens.jpg)
+![창 폭 824px에서 고치기 전과 뒤, 컴퓨터 밝게·어둡게, 휴대폰](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v6_showcase_screens.jpg)
 
 - **두 칸이 768px부터.** 컴퓨터 화면을 반만 쓴 창이나 세운 iPad에서도 왼쪽 사진, 오른쪽 글로 나온다. 전에는 960px부터였다.
 - **제목.** 위에 여백을 두고 끝에 마침표를 붙였다("3D 만드는 중."). 크기는 휴대폰 32px, 768px부터 40px, 960px부터 48px.
@@ -247,7 +247,7 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 
 ③ 결과 화면은 앞에서 두 칸과 상자 모서리만 맞췄다. 이번에는 오른쪽 칸을 제품 구입 페이지의 오른쪽 칸처럼 다듬었다.
 
-![③ 고치기 전과 뒤, IDOL 3D 글자 전과 뒤, 창 폭 824px, 휴대폰](../../results/grids/app/app_v7_showcase_result.jpg)
+![③ 고치기 전과 뒤, IDOL 3D 글자 전과 뒤, 창 폭 824px, 휴대폰](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v7_showcase_result.jpg)
 
 - **큰 제목.** "3D가 완성됐습니다."와 회색 한 줄("끌어서 돌려 보고, 파일로 내려받으세요.")을 맨 위에 둔다.
   - 이 제목은 `ResultScreen.js`의 `.result-head`다. `app.css`와 `app-figma.css`에서는 숨겨서, 기본 모양과 피그마 모양에는 나오지 않는다.
@@ -267,9 +267,9 @@ v1(휴대폰 폭 한 줄, 컴퓨터에서도 가운데 휴대폰 폭)은 [app_v1
 iOS 느낌을 더 내는 두 가지. 12/13에는 주소 뒤에 `?try=zoom`, `?try=shadow`를 붙일 때만 보이는 예시였고, 12/14부터 늘 켜져 있다
 ([기본으로 정한 것](#기본으로-정한-것-1214-보고-52)). 스위치였던 `trial.js`는 지웠다. 아래는 12/13에 쓴 설명이다.
 
-![예시 1: ②의 사진 상자가 커지며 3D 상자가 됨(0~0.65초). 예시 2: 3D 밑 바닥 그림자, 지금과 나란히](../../results/grids/app/app_v4_try.jpg)
+![예시 1: ②의 사진 상자가 커지며 3D 상자가 됨(0~0.65초). 예시 2: 3D 밑 바닥 그림자, 지금과 나란히](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_try.jpg)
 
-![예시 1을 2배 느리게: 사진 상자가 커지고, 사진이 빠지고, 3D 상자의 사진이 또렷해짐](../../results/grids/app/app_v4_try_zoom.gif)
+![예시 1을 2배 느리게: 사진 상자가 커지고, 사진이 빠지고, 3D 상자의 사진이 또렷해짐](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v4_try_zoom.gif)
 
 1. **②→③ 확대 이어지기** (`app.js`의 `zoomInto`, `app.css`의 `::view-transition-*`). iOS에서 카드나 앱을 열 때처럼, ②가
    끝나면 사진이 든 상자가 0.5초 동안 커져 ③의 3D 상자가 된다. 지금은 화면 전체가 오른쪽에서 밀려 들어온다.
@@ -298,13 +298,13 @@ Materials, Typography를 읽고, 보고 42에서 확인받은 목록(공통 G1~G
 않았다(Vue의 `<Transition>`과 CSS, 사진 한 장 날리기만 브라우저의 `element.animate()`). 애플 글꼴·기호·그림도 쓰지 않았다.
 확인 때 정한 두 가지: 동영상 버튼은 작은 안내 한 줄로 줄였고(U3), 테마 첫 칸 이름은 "기기 설정"으로 줄였다(S1).
 
-![다듬은 뒤의 휴대폰 화면 넷(밝게·어둡게)과 컴퓨터 결과 화면(밝게·어둡게). 설정 시트와 위 막대는 반투명](../../results/grids/app/app_v3_polish.jpg)
+![다듬은 뒤의 휴대폰 화면 넷(밝게·어둡게)과 컴퓨터 결과 화면(밝게·어둡게). 설정 시트와 위 막대는 반투명](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_polish.jpg)
 
-![화면 이동: 사진을 고르고 3D 만들기를 누르면 ②가 오른쪽에서 겹쳐 들어오고 사진이 제자리로 날아간다. ②→③은 3D가 먼저, 아래 칸이 조금 늦게. "새 사진"은 반대 방향](../../results/grids/app/app_v3_polish_screens.gif)
+![화면 이동: 사진을 고르고 3D 만들기를 누르면 ②가 오른쪽에서 겹쳐 들어오고 사진이 제자리로 날아간다. ②→③은 3D가 먼저, 아래 칸이 조금 늦게. "새 사진"은 반대 방향](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_polish_screens.gif)
 
-![설정 시트: 아래에서 올라오고, 고른 칸의 검은 바탕이 미끄러져 옮겨 가고, 손가락으로 끌어 내리면 따라오다 닫힌다](../../results/grids/app/app_v3_polish_sheet.gif)
+![설정 시트: 아래에서 올라오고, 고른 칸의 검은 바탕이 미끄러져 옮겨 가고, 손가락으로 끌어 내리면 따라오다 닫힌다](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_polish_sheet.gif)
 
-![기다리기 화면에서 단계가 끝날 때: 노란색이 빠지고 체크 표시가 커지며 나타난다](../../results/grids/app/app_v3_polish_steps.gif)
+![기다리기 화면에서 단계가 끝날 때: 노란색이 빠지고 체크 표시가 커지며 나타난다](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v3_polish_steps.gif)
 
 | 목록 | 바꾼 것 | 이유 |
 |---|---|---|
@@ -334,9 +334,9 @@ Materials, Typography를 읽고, 보고 42에서 확인받은 목록(공통 G1~G
 시안의 글꼴 둘을 `../vendor/fonts/`에 넣어, 인터넷이 없어도 어느 기기에서나 같은 모양이다. 한글은 Gothic A1(굵기 400·700·800·900),
 숫자와 짧은 영어(IDOL 3D, GLB, TOP 5)는 Space Grotesk(500·700)다. 둘 다 SIL Open Font License 1.1이고 라이선스 전문을 같이 두었다.
 
-![글꼴 넣기 전후. 왼쪽 둘은 올리기 화면(밝은), 오른쪽 둘은 결과 화면(어두운). 각각 기기 기본 글꼴과 새 글꼴](../../results/grids/app/app_v2_fonts.jpg)
+![글꼴 넣기 전후. 왼쪽 둘은 올리기 화면(밝은), 오른쪽 둘은 결과 화면(어두운). 각각 기기 기본 글꼴과 새 글꼴](https://raw.githubusercontent.com/packetways/Orbit/main/results/grids/app/app_v2_fonts.jpg)
 
-- Gothic A1 원본은 굵기 하나에 2.3 MB라 그대로 쓰지 않았다. [`scripts/make_fonts.py`](../../scripts/make_fonts.py)가 Google Fonts에
+- Gothic A1 원본은 굵기 하나에 2.3 MB라 그대로 쓰지 않았다. [`scripts/make_fonts.py`](https://github.com/packetways/Orbit/blob/main/scripts/make_fonts.py)가 Google Fonts에
   필요한 글자만 담은 파일을 달라고 해서 받는다(Google이 직접 잘라 준다).
   - 핵심 파일(`gothic-a1-<굵기>-core.woff2`, 약 25 KB): 화면 코드와 가짜 서버 문장에 쓰인 한글 189자와 영문·숫자·기호.
     보통 화면은 이것만 받는다. 한 화면이 받는 글꼴은 모두 약 120 KB다.

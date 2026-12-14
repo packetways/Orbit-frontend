@@ -17,7 +17,7 @@ GLB용 파일 6개는 받은 뒤 크기와 SHA-256이 jsDelivr 파일 목록(`da
 | `three/addons/loaders/GLTFLoader.js` | `three@0.187.0` `examples/jsm/loaders/GLTFLoader.js` (GLB 메시 뷰어 `../viewer/glb.html`이 씀) |
 | `three/addons/utils/BufferGeometryUtils.js`, `three/addons/utils/SkeletonUtils.js` | `three@0.187.0` `examples/jsm/utils/` (GLTFLoader가 부름) |
 | `three/addons/loaders/DRACOLoader.js` | `three@0.187.0` `examples/jsm/loaders/DRACOLoader.js` (Draco로 줄인 GLB 풀기) |
-| `fonts/` | 화면(`../app/`)의 글꼴. Gothic A1(한글)과 Space Grotesk(숫자·영문)를 2026-12-12에 [`scripts/make_fonts.py`](../../scripts/make_fonts.py)로 Google Fonts(`fonts.googleapis.com/css2?text=…`)에서 화면에 쓰는 글자만 잘라 받았다. 22개 `.woff2`(모두 692 KB)와 그 `@font-face`를 적은 `fonts.css`. **SIL Open Font License 1.1**이고 전문은 `OFL-gothic-a1.txt`, `OFL-space-grotesk.txt`(github.com/google/fonts의 OFL.txt 그대로)에 있다. 두 파일 머리에 따로 정한 예약 글꼴 이름(Reserved Font Name)은 적혀 있지 않다 |
+| `fonts/` | 화면(`../app/`)의 글꼴. Gothic A1(한글)과 Space Grotesk(숫자·영문)를 2026-12-12에 [`scripts/make_fonts.py`](https://github.com/packetways/Orbit/blob/main/scripts/make_fonts.py)로 Google Fonts(`fonts.googleapis.com/css2?text=…`)에서 화면에 쓰는 글자만 잘라 받았다. 22개 `.woff2`(모두 692 KB)와 그 `@font-face`를 적은 `fonts.css`. **SIL Open Font License 1.1**이고 전문은 `OFL-gothic-a1.txt`, `OFL-space-grotesk.txt`(github.com/google/fonts의 OFL.txt 그대로)에 있다. 두 파일 머리에 따로 정한 예약 글꼴 이름(Reserved Font Name)은 적혀 있지 않다 |
 | `three/addons/libs/draco/gltf/draco_wasm_wrapper.js`, `draco_decoder.wasm` | `three@0.187.0` `examples/jsm/libs/draco/gltf/`. Google Draco의 해독기로 **Apache-2.0**이다. 전문은 저장소 맨 위 `LICENSE`와 같다 |
 
 페이지는 import map으로 `three`를 `three/three.module.min.js`에, `three/addons/`를 `three/addons/`에 잇는다

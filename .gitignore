@@ -1,0 +1,3 @@
+# example results the mock backend reads (mock/prepare.py writes the list here); the results stay on the computer that made them
+samples/
+__pycache__/
