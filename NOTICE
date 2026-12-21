@@ -8,7 +8,8 @@ its history. The 3D it shows is made by Idol by Speridlabs (https://github.com/s
 https://huggingface.co/speridlabs/idol, Apache-2.0), run on the backend; no model and no model weights are here.
 
 The pictures in app/media/showcase (the page's first screen) are renders of objects generated from idol-sdk's demo
-images; its photo-*.jpg are five of those demo images, made smaller.
+images; its photo-*.jpg are five of those demo images, made smaller. app/media/showcase/dark holds the same renders with the light
+ground made dark (tools/make_dark_showcase.py), for the dark look.
 
 The files in vendor/ keep their own licences: Vue, three.js and Spark (MIT), the Draco decoder from three.js
 (Apache-2.0), Gothic A1 and Space Grotesk (SIL Open Font License 1.1). vendor/README.md lists each file with its
