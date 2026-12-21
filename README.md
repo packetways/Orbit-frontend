@@ -14,7 +14,7 @@
 | 팀원 | 맡은 일 |
 |---|---|
 | 김윤석 | 3D 생성 모델(Idol) 경량화: 스텝 증류, int8 양자화, 카메라 다시 맞추기 실험. 웹 화면 전체(이 저장소): 올리기·기다리기·결과·닮은 물체·커뮤니티·작동 원리. |
-| 무결 | 서버(Orbit-backend): Django API, GPU 작업자 1개와 대기열, 결과 파일 보관(1시간)과 브라우저별 접근 제한, 서비스 운영. |
+| 무결 | Django 백엔드 서버(Orbit-backend): API, GPU 작업자 1개와 대기열, 결과 파일 보관(1시간)과 브라우저별 접근 제한. 배포와 운영. 동영상 → 3D 가우시안(3DGS) 담당(서비스에는 아직 없음). |
 
 ## B. 목표와 실제 구현 정도
 
@@ -140,6 +140,12 @@ erDiagram
 - 닮은 물체: 누르면 사진부터 띄우고 3D가 오면 바꿈 ...
 - 대비: 꺼진 점 2.9 -> 3.7:1, 입력 칸 테두리 1.3 -> 3.5:1 (WCAG 1.4.11)
 ```
+
+**커밋 화면.** 세 저장소의 GitHub 커밋 목록이다(12/21). GitLab 13-pjt에 올린 뒤에는 그 화면으로 바꾼다.
+
+| Orbit-frontend (작업 브랜치) | Orbit | Orbit-backend |
+|---|---|---|
+| ![Orbit-frontend 커밋](docs/shots/commits-Orbit-frontend.jpg) | ![Orbit 커밋](docs/shots/commits-Orbit.jpg) | ![Orbit-backend 커밋](docs/shots/commits-Orbit-backend.jpg) |
 
 **키 관리.** 외부 서비스 키가 없다. Django `SECRET_KEY`는 서버가 켜질 때마다 새로 만든다. 커뮤니티 비밀번호는 서버에
 해시로만 두도록 [약속서](app/community-api.md)에 적었고, 브라우저에는 닉네임만 기억한다.
